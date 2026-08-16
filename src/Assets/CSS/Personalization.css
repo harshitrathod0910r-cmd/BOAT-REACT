@@ -1,0 +1,201 @@
+.personalization-section {
+  width: 95%;
+  margin: 40px auto;
+}
+
+.personalization-title {
+  text-align: center;
+  font-size: 23px;
+  font-weight: 700;
+  margin-bottom: 30px;
+}
+
+.personalization-title span {
+  color: #ff0000;
+}
+
+/* Grid */
+
+.personalization-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+/* Card */
+
+.personalization-card {
+  display: flex;
+  background: #fff;
+  border: 1px solid #e6e6e6;
+  border-radius: 15px;
+  overflow: hidden;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.personalization-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* Left */
+
+.personalization-left {
+  width: 38%;
+  background: #f7f7f7;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.personalization-image {
+  width: 100%;
+  height: 170px;
+  object-fit: contain;
+  padding: 12px;
+}
+
+.personalization-offer-tag {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background: #000;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+
+.personalization-playback {
+  background: #ffc400;
+  text-align: center;
+  padding: 8px;
+  font-size: 13px;
+  font-weight: 700;
+  color: #000;
+}
+
+/* Right */
+
+.personalization-right {
+  width: 62%;
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+}
+
+.personalization-rating-row {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 13px;
+  color: #555;
+}
+
+.personalization-best-seller {
+  margin-left: auto;
+  background: #f3f3f3;
+  padding: 3px 8px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+.personalization-name {
+  font-size: 16px;
+  font-weight: 700;
+  color: #111;
+  margin: 8px 0 10px;
+  line-height: 1.3;
+}
+
+.personalization-price-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+  margin-bottom: 10px;
+}
+
+.personalization-price {
+  font-size: 16px;
+  font-weight: 700;
+  color: #000;
+}
+
+.personalization-old-price {
+  font-size: 13px;
+  color: #999;
+  text-decoration: line-through;
+}
+
+.personalization-discount {
+  font-size: 13px;
+  color: #12b76a;
+  font-weight: 700;
+}
+
+.personalization-feature-tags {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+.personalization-feature-tags span {
+  background: #f2f4f7;
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 11px;
+  color: #333;
+}
+
+.personalization-btn {
+  margin-top: auto;
+  width: 100%;
+  border: none;
+  background: #20262d;
+  color: #fff;
+  padding: 11px;
+  border-radius: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.personalization-btn:hover {
+  background: #000;
+}
+
+/* Tablet */
+
+@media (max-width: 1200px) {
+  .personalization-container {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+
+@media (max-width: 768px) {
+  .personalization-container {
+    grid-template-columns: 1fr;
+  }
+
+  .personalization-card {
+    flex-direction: column;
+  }
+
+  .personalization-left,
+  .personalization-right {
+    width: 100%;
+  }
+
+  .personalization-image {
+    height: 220px;
+  }
+}
